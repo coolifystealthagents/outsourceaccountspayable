@@ -39,12 +39,12 @@
       "slug": "invoice-data-capture",
       "title": "Invoice Data Capture",
       "description": "Turn incoming invoices into complete, source-linked records that are ready for coding and approval review.",
-      "intro": "Missing fields, unreadable attachments, and inconsistent naming make downstream review slower and weaken the evidence trail.",
+      "intro": "Start with the invoice sources and formats your team actually receives. Agree which fields to capture, how to handle multi-page invoices, and which coding rules the capture team may apply. Unclear entries stay visible for review before they reach posting.",
       "audience": "AP teams with shared inboxes, scanned invoices, portal downloads, or inconsistent entry backlogs.",
       "scope": [
-        "Data entry and source attachment",
-        "Completeness and format checks",
-        "Exception logging"
+        "Capture supplier ID, invoice number, dates, currency, totals, tax, and PO references from approved sources.",
+        "Follow the field map for line items, credits, and attachments. Flag failed validation or uncertain coding with the source evidence.",
+        "Return an import-ready batch or save records to the agreed AP staging queue."
       ],
       "inputs": [
         "Invoice files and approved intake channels",
@@ -52,11 +52,9 @@
         "Required field and naming rules"
       ],
       "outputs": [
-        "Capture queue",
-        "Field validation log",
-        "Rejected-file list",
-        "Source attachment register",
-        "Daily exception summary"
+        "A staged invoice file with source links and mapped fields",
+        "An exception log for missing PO references, possible duplicates, and uncertain vendor records",
+        "A sample review record showing which fields were checked and what needed correction"
       ],
       "controls": [
         "Check the required fields and source records before an item is marked complete.",
@@ -64,9 +62,9 @@
         "Review aging items, unresolved questions, and repeat exceptions with the responsible manager."
       ],
       "workflow": [
-        "Receive and identify. Collect invoices only from approved channels, confirm the file opens, and identify the entity and vendor",
-        "Capture required fields. Enter invoice number, date, amount, currency, due date, and approved reference fields without inferring missing facts",
-        "Validate and route. Compare the entry with the source image, hold incomplete records, and route exceptions to the named reviewer"
+        "Agree the field map and allowed formats using representative invoice samples.",
+        "Capture records and compare totals, currency, and invoice identity with the source.",
+        "Separate validated captures from exceptions, then hand both queues to the AP reviewer with the volume and expected review time."
       ],
       "boundaries": [
         "Accounting policy and coding approval",
@@ -74,18 +72,17 @@
         "Invoice and payment approval"
       ],
       "scenarios": [
-        "A shared mailbox has a week of unentered invoices. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Scans arrive with unreadable totals or missing pages. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Several entities require different intake rules. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "A two-page invoice contains a credit adjustment that appears only on the second page. The specialist keeps both pages attached, reconciles the line total to the amount due, and sends questionable coding to the reviewer with the original line highlighted.",
+        "Two invoices arrive through email and a supplier portal with differently formatted numbers. The specialist links both inputs in the exception queue so the AP reviewer can decide whether to suppress a duplicate."
       ],
       "faqs": [
         {
-          "question": "Can the specialist infer a missing field?",
-          "answer": "No. Missing or unclear facts should be marked as exceptions and sent to the designated owner."
+          "question": "Can you enter invoices directly into our AP system?",
+          "answer": "If your approved process permits it, capture can end in an AP staging queue. Your reviewer decides when records are released for posting."
         },
         {
-          "question": "How is capture quality checked?",
-          "answer": "Use source-to-record sampling, required-field checks, duplicate signals, and a correction log reviewed on a fixed cadence."
+          "question": "What happens if the invoice total fails validation?",
+          "answer": "It remains in the exception queue with the mismatched fields and attached invoice. Agree who can request a corrected invoice and who can approve a variance."
         }
       ],
       "related": [
@@ -95,7 +92,9 @@
       ],
       "image": "/studio-20261113/invoice-data-capture.webp",
       "alt": "Hands sorting invoices on an office desk, showcasing administrative work indoors.",
-      "position": "50% 45%"
+      "position": "50% 45%",
+      "serviceDescription": "Turn incoming invoices into documented AP records with source attachments, field checks, and a queue for exceptions.",
+      "cta": "Request a quote for invoice data entry support"
     },
     {
       "slug": "three-way-match-support",
@@ -163,12 +162,12 @@
       "slug": "purchase-order-reconciliation",
       "title": "Purchase Order Reconciliation",
       "description": "Reconcile purchase order commitments, receipts, invoices, and residual balances before they distort the AP queue or close.",
-      "intro": "Stale or partially used orders hide real obligations and create repeat exceptions during invoice review.",
+      "intro": "A purchase order can stay open for legitimate reasons, including partial shipments or staggered billing. Reconcile at line level using the receipt, invoice, and any approved amendment so those cases remain distinct from missing evidence or an unexpected charge.",
       "audience": "Finance and procurement teams with old open POs, partial receipts, or unexplained committed balances.",
       "scope": [
-        "Open-item reconciliation",
-        "Evidence assembly",
-        "Status and owner tracking"
+        "Match items, quantities, unit prices, and receipt references across purchase orders and invoices.",
+        "Compare supplier statements or remittances to open lines where your process calls for it.",
+        "Flag quantity, price, or timing differences for the buyer, receiver, or AP owner assigned to resolve them."
       ],
       "inputs": [
         "Open purchase order report",
@@ -176,11 +175,9 @@
         "Owner-approved closure and change rules"
       ],
       "outputs": [
-        "PO reconciliation workbook",
-        "Residual commitment list",
-        "Missing evidence queue",
-        "Owner decision register",
-        "Close-ready summary"
+        "A reconciliation organized by matched, partial, and unmatched lines",
+        "An exception log with supporting references, follow-up date, and resolution owner",
+        "An open PO review showing balances awaiting receipt or approval"
       ],
       "controls": [
         "Check the required fields and source records before an item is marked complete.",
@@ -188,9 +185,9 @@
         "Review aging items, unresolved questions, and repeat exceptions with the responsible manager."
       ],
       "workflow": [
-        "Build the population. Export open orders and connect invoice, receipt, and amendment records",
-        "Explain the balance. Classify received, invoiced, cancelled, and unsupported amounts using approved definitions",
-        "Prepare owner action. Route closure, receipt, amendment, and accrual questions to their accountable owners"
+        "Agree the date range, matching rules, and any tolerances already approved by AP.",
+        "Compare records line by line and record the reason an open item cannot be matched.",
+        "Send each exception to the buyer, receiver, or vendor contact and return the resolution evidence to AP."
       ],
       "boundaries": [
         "PO amendment or closure",
@@ -198,18 +195,17 @@
         "Spend approval"
       ],
       "scenarios": [
-        "A completed project still has open commitments. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Partial receipts do not match invoice history. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Old orders need review before year end. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "A supplier invoices the full quantity after the first of two shipments. The specialist matches the first receipt, marks the remainder as unmatched, and sends the receiving lead the invoice date and expected second receipt date. The AP reviewer decides how to handle the balance.",
+        "A buyer approved a new unit price in a PO amendment that has not reached the invoice queue. The specialist links the approved amendment so AP can compare it with the billed line."
       ],
       "faqs": [
         {
-          "question": "Can the specialist close a purchase order?",
-          "answer": "They can prepare the evidence and record the decision. Closure remains with an authorized procurement or finance owner."
+          "question": "Can we pilot the service on one month of open POs?",
+          "answer": "Yes. Use a representative mix of complete, partial, and disputed lines and review the resulting exception list together."
         },
         {
-          "question": "How often should the queue be reviewed?",
-          "answer": "Use a cadence that matches invoice volume and close needs, with extra review before material reporting cutoffs."
+          "question": "Can a coordinator release a payment hold?",
+          "answer": "The coordinator can record the updated evidence and route the request. Payment-hold decisions stay with your authorized approver."
         }
       ],
       "related": [
@@ -219,18 +215,20 @@
       ],
       "image": "/studio-20261113/purchase-order-reconciliation.webp",
       "alt": "Business professionals in a meeting discussing documents and data in an office setting.",
-      "position": "50% 45%"
+      "position": "50% 45%",
+      "serviceDescription": "Compare PO, receipt, and invoice lines and give buyers an exception list with the evidence to resolve each variance.",
+      "cta": "Scope a purchase order reconciliation pilot"
     },
     {
       "slug": "vendor-statement-reconciliation",
       "title": "Vendor Statement Reconciliation",
       "description": "Compare supplier statements with the AP ledger and create an evidence-backed list of missing, duplicated, disputed, or unapplied items.",
-      "intro": "Statement differences remain ambiguous when invoice, payment, credit, and timing evidence is scattered.",
+      "intro": "Use a defined statement period and the matching ledger cutoff. The specialist links matching lines and documents what remains open, including items that appear on only one side. Your AP owner determines which differences need a correction, supplier follow-up, or no action.",
       "audience": "AP teams managing high-volume suppliers, recurring credits, or frequent balance inquiries.",
       "scope": [
-        "Line-item matching",
-        "Document requests",
-        "Difference tracking"
+        "Compare invoices, credits, and payments using supplier references, amount, and posted date.",
+        "Identify missing, duplicate, and unmatched items and record likely timing differences with supporting evidence.",
+        "Track which discrepancies require vendor follow-up and which belong to an internal posting owner."
       ],
       "inputs": [
         "Current supplier statement",
@@ -238,11 +236,9 @@
         "Payment and credit memo references"
       ],
       "outputs": [
-        "Statement reconciliation",
-        "Difference register",
-        "Document request list",
-        "Dispute handoff packet",
-        "Completion log"
+        "A statement-to-ledger schedule with references for matched and open items",
+        "A discrepancy register with next steps and resolution status",
+        "A concise handoff for the AP reviewer showing unresolved balances and outstanding evidence"
       ],
       "controls": [
         "Check the required fields and source records before an item is marked complete.",
@@ -250,9 +246,9 @@
         "Review aging items, unresolved questions, and repeat exceptions with the responsible manager."
       ],
       "workflow": [
-        "Confirm statement scope. Verify supplier account, currency, period, cutoff, and legal entity",
-        "Match ledger activity. Compare invoices, credits, payments, and unapplied items using source references",
-        "Resolve or escalate. Request routine records and send disputes, cash application, or master-data issues to the proper owner"
+        "Agree a supplier list, cutoff date, and expected evidence format.",
+        "Compare statement lines with open and cleared AP entries using the approved matching rules.",
+        "Route missing documentation and ledger differences to their owners. Track replies until the reviewer confirms closure."
       ],
       "boundaries": [
         "Dispute settlement",
@@ -260,18 +256,17 @@
         "Payment approval"
       ],
       "scenarios": [
-        "A key supplier reports overdue invoices. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Credits appear on only one record set. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "A payment is not applied to the expected invoice. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "The vendor statement shows an invoice already paid near month end. The specialist links the ledger payment and bank reference, records the dates, and asks the approved vendor contact to confirm whether the cash was applied after their cutoff.",
+        "A credit appears on the statement but has not reached the ledger. The specialist requests the credit document and sends AP the amount, related invoice reference, and open reconciliation balance."
       ],
       "faqs": [
         {
-          "question": "Will reconciliation confirm the vendor is correct?",
-          "answer": "No. It identifies what agrees, what differs, and which evidence is missing so the owner can decide."
+          "question": "Can this cover a short list of priority suppliers?",
+          "answer": "Yes. Start where recurring statement differences take the most time and agree whether the work follows a weekly review or the close calendar."
         },
         {
-          "question": "Can suppliers be contacted?",
-          "answer": "Yes, using approved templates and channels for factual document requests and status follow-up."
+          "question": "What happens if the vendor and ledger totals still differ?",
+          "answer": "The schedule shows the difference, the evidence checked, the named owner, and the next follow-up. Your reviewer approves any ledger adjustments."
         }
       ],
       "related": [
@@ -281,7 +276,9 @@
       ],
       "image": "/studio-20261113/vendor-statement-reconciliation.webp",
       "alt": "A confident woman in white long sleeves holding folders and a calculator against a brick wall.",
-      "position": "50% 30%"
+      "position": "50% 30%",
+      "serviceDescription": "Compare supplier statements with the AP ledger and keep missing invoices, unmatched credits, and timing differences in a reviewable schedule.",
+      "cta": "Review vendor statement reconciliation scope"
     },
     {
       "slug": "payment-run-preparation",
@@ -597,12 +594,12 @@
       "slug": "aging-report-preparation",
       "title": "Aging Report Preparation",
       "description": "Prepare an explainable AP aging view with owners, source dates, holds, disputes, and next actions attached to material items.",
-      "intro": "Balances look overdue without context when credits, holds, disputes, timing, and payment status are not reconciled.",
+      "intro": "Use the same cutoff, currency treatment, and aging buckets each reporting period. The specialist builds the schedule from open payables and flags details that affect interpretation, including credits, disputed balances, and invoices with missing due dates.",
       "audience": "Controllers and AP leaders who need more than a raw aging export for cash planning and close review.",
       "scope": [
-        "Report preparation",
-        "Status reconciliation",
-        "Owner and action tracking"
+        "Group open balances by vendor and age them by the agreed due-date rule.",
+        "Compare the aging total with the AP control account for the same cutoff and document reconciling items.",
+        "Flag stale credits, missing due dates, disputed items, and vendor balances that need owner confirmation."
       ],
       "inputs": [
         "AP aging export",
@@ -610,11 +607,9 @@
         "Statement, dispute, and credit evidence"
       ],
       "outputs": [
-        "Reviewed aging report",
-        "Material-item commentary",
-        "Owner action queue",
-        "Stale balance list",
-        "Cutoff summary"
+        "An as-of-date aging schedule with bucket definitions",
+        "A ledger tie-out showing differences and the linked supporting records",
+        "A list of exceptions and the person responsible for reviewing them"
       ],
       "controls": [
         "Check the required fields and source records before an item is marked complete.",
@@ -622,9 +617,9 @@
         "Review aging items, unresolved questions, and repeat exceptions with the responsible manager."
       ],
       "workflow": [
-        "Confirm the report basis. Record entity, currency, aging date, due-date source, and excluded populations",
-        "Add evidence and status. Connect holds, disputes, credits, payments, and statement differences to material balances",
-        "Prepare the review. Summarize aged items by owner and next action without predicting or authorizing payment"
+        "Confirm the cutoff time, ledger export, and bucket rules with the AP lead.",
+        "Build the schedule and perform the tie-out using exports from the same reporting period.",
+        "Send the schedule and unresolved differences to the close reviewer, with a note about any entries posted after cutoff."
       ],
       "boundaries": [
         "Cash forecasting",
@@ -632,18 +627,17 @@
         "Payment prioritization"
       ],
       "scenarios": [
-        "Leadership needs a close-ready aging view. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Old credits distort supplier balances. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Due dates conflict across source records. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "The aging export includes a payment posted after the reporting cutoff. The specialist prepares a matched-date export, records the timing difference, and sends the corrected view and evidence to the close reviewer.",
+        "A supplier credit appears in an older bucket with no linked invoice. The schedule shows it separately and names the vendor owner who can confirm how it should be applied."
       ],
       "faqs": [
         {
-          "question": "Is the report a cash forecast?",
-          "answer": "No. It presents AP status and exceptions. Treasury and finance owners make cash and payment decisions."
+          "question": "Can you use our existing aging buckets?",
+          "answer": "Yes. Share the current bucket definitions and the fallback rule for absent due dates so each period is comparable."
         },
         {
-          "question": "How are old items handled?",
-          "answer": "Each material item receives a documented status, source, owner, and next action rather than being silently removed."
+          "question": "Who decides whether to clear stale balances?",
+          "answer": "Your AP reviewer investigates and approves the treatment. The schedule preserves the source and any reconciling differences."
         }
       ],
       "related": [
@@ -653,18 +647,20 @@
       ],
       "image": "/studio-20261113/aging-report-preparation.webp",
       "alt": "Professional team of Muslim women and colleague reviewing documents and data in an office meeting.",
-      "position": "50% 45%"
+      "position": "50% 45%",
+      "serviceDescription": "Prepare an accounts payable aging schedule with a ledger tie-out and a list of open items that need a reviewer.",
+      "cta": "Request a sample aging report"
     },
     {
       "slug": "tax-document-collection",
       "title": "Tax Document Collection",
       "description": "Collect, index, and follow up on required supplier tax documents without making tax-validity or classification decisions.",
-      "intro": "Missing, expired, or inconsistently stored documents create avoidable review work and reporting uncertainty.",
+      "intro": "Payee onboarding works best when each document has a clear state and reviewer. Use your approved collection method for W-9, W-8, and other forms on your checklist. The collection specialist checks completeness and routes questions about the correct form, certification, or treatment to your tax owner.",
       "audience": "AP and vendor teams preparing supplier records for reporting, refresh cycles, or onboarding.",
       "scope": [
-        "Document requests",
-        "Completeness and date tracking",
-        "Secure indexing"
+        "Request the form specified by your onboarding checklist and store it in the approved restricted location.",
+        "Check the submitted business name, identifier field completion, date, and signature against the agreed checklist. Record discrepancies without exposing identifiers in shared reports.",
+        "Follow up on missing or out-of-date forms and route unresolved records to the tax or compliance owner before the payment cutoff."
       ],
       "inputs": [
         "Supplier population",
@@ -672,11 +668,9 @@
         "Approved secure storage and follow-up templates"
       ],
       "outputs": [
-        "Tax document register",
-        "Missing and refresh queue",
-        "Request history",
-        "Secure file index",
-        "Reviewer exception packet"
+        "A payee register with received, incomplete, pending, or reviewed status",
+        "An exception log with owner, deadline, and links to access-controlled documents",
+        "A review list for outstanding items ahead of each payment run"
       ],
       "controls": [
         "Check the required fields and source records before an item is marked complete.",
@@ -684,9 +678,9 @@
         "Review aging items, unresolved questions, and repeat exceptions with the responsible manager."
       ],
       "workflow": [
-        "Define the population. Confirm suppliers, legal entities, document types, and review dates under the approved requirement matrix",
-        "Collect and index. Request records through approved channels and store them in the designated restricted location",
-        "Route exceptions. Send unclear names, classifications, identifiers, and form questions to the qualified tax owner"
+        "Set the form checklist, secure intake channel, and deadline rules with your payee onboarding owner.",
+        "Match received forms to the approved vendor record and record checklist results.",
+        "Send unresolved mismatches to the tax owner and let AP know which records still await clearance."
       ],
       "boundaries": [
         "Tax classification",
@@ -694,18 +688,17 @@
         "Reporting and withholding policy"
       ],
       "scenarios": [
-        "Year-end review shows missing forms. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "A supplier legal name changed. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Foreign supplier records need specialist review. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "A vendor returns a signed form under a legal name that differs from the vendor master. The specialist records the mismatch, links the privately stored form, and sends the record to your tax owner. The AP reviewer sees the pending status before preparing the run.",
+        "An onboarding request is still missing a form near cutoff. The specialist records the last reminder and next follow-up, then adds the vendor to the exception list for the payment reviewer."
       ],
       "faqs": [
         {
-          "question": "Can the specialist decide which tax form applies?",
-          "answer": "No. A qualified owner defines the requirement and resolves classification questions."
+          "question": "Who decides which form applies to a payee?",
+          "answer": "Your tax owner supplies that rule and reviews ambiguous cases. The specialist follows the approved collection and completeness checklist."
         },
         {
-          "question": "Where should documents be stored?",
-          "answer": "Use the approved restricted system, not personal email folders or local devices."
+          "question": "Are taxpayer identifiers included in status reports?",
+          "answer": "Keep full identifiers in the approved restricted system. The shared status register can show the vendor reference, document state, and next action."
         }
       ],
       "related": [
@@ -715,7 +708,9 @@
       ],
       "image": "/studio-20261113/tax-document-collection.webp",
       "alt": "Finance professional reviewing printed documents at a desk",
-      "position": "50% 45%"
+      "position": "50% 45%",
+      "serviceDescription": "Maintain a payee document register and send missing or mismatched forms to the right owner before a payment run.",
+      "cta": "Request a scoped quote for tax document collection support"
     },
     {
       "slug": "month-end-ap-close-support",

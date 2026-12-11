@@ -73,7 +73,8 @@
       ],
       "scenarios": [
         "A two-page invoice contains a credit adjustment that appears only on the second page. The specialist keeps both pages attached, reconciles the line total to the amount due, and sends questionable coding to the reviewer with the original line highlighted.",
-        "Two invoices arrive through email and a supplier portal with differently formatted numbers. The specialist links both inputs in the exception queue so the AP reviewer can decide whether to suppress a duplicate."
+        "Two invoices arrive through email and a supplier portal with differently formatted numbers. The specialist links both inputs in the exception queue so the AP reviewer can decide whether to suppress a duplicate.",
+        "A box of office invoices is scanned by the client and sent in one file. Separate the digital pages by invoice, preserve attachment order, check the image and extracted text, and flag unreadable pages for replacement. Return an indexed archive with the capture record and source name."
       ],
       "faqs": [
         {
@@ -83,6 +84,10 @@
         {
           "question": "What happens if the invoice total fails validation?",
           "answer": "It remains in the exception queue with the mismatched fields and attached invoice. Agree who can request a corrected invoice and who can approve a variance."
+        },
+        {
+          "question": "Can you index scanned AP documents?",
+          "answer": "Yes. Agree a naming rule, retrieval fields, file format, and retention owner. Your approved intake process supplies the scans. The capture team checks and indexes the digital files and returns a list of documents that need replacement."
         }
       ],
       "related": [
@@ -257,7 +262,8 @@
       ],
       "scenarios": [
         "The vendor statement shows an invoice already paid near month end. The specialist links the ledger payment and bank reference, records the dates, and asks the approved vendor contact to confirm whether the cash was applied after their cutoff.",
-        "A credit appears on the statement but has not reached the ledger. The specialist requests the credit document and sends AP the amount, related invoice reference, and open reconciliation balance."
+        "A credit appears on the statement but has not reached the ledger. The specialist requests the credit document and sends AP the amount, related invoice reference, and open reconciliation balance.",
+        "An audit reviewer asks why two older invoices remain on a supplier statement. Capture the statement date and line references, attach the PO and receiving evidence, and mark which items are blocked by missing records. The AP reviewer signs off on the reconciliation and the auditor determines what further evidence is needed."
       ],
       "faqs": [
         {
@@ -267,6 +273,10 @@
         {
           "question": "What happens if the vendor and ledger totals still differ?",
           "answer": "The schedule shows the difference, the evidence checked, the named owner, and the next follow-up. Your reviewer approves any ledger adjustments."
+        },
+        {
+          "question": "Can you prepare evidence for an AP audit?",
+          "answer": "The team can assemble statement tie-outs, match records, and payment evidence in the client’s review file. The AP owner signs off on the workpaper and the auditor controls audit testing and conclusions."
         }
       ],
       "related": [
@@ -321,7 +331,8 @@
       "scenarios": [
         "A weekly run has late approval changes. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
         "Several entities pay in different currencies. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "A supplier requested new bank details near cutoff. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "A supplier requested new bank details near cutoff. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
+        "The bank statement shows one EFT settlement, but the AP register shows multiple supplier payments and a returned entry. Link the batch identifier, remittance advice, and supplier ledger references. Escalate the difference to Treasury before anyone reissues a payment."
       ],
       "faqs": [
         {
@@ -331,6 +342,10 @@
         {
           "question": "What happens after the list is prepared?",
           "answer": "An independent reviewer checks the population, totals, holds, and change evidence before any release action."
+        },
+        {
+          "question": "What if an EFT batch does not match the bank debit?",
+          "answer": "Compare the approved batch total, debit, remittance references, and return records. Treasury reviews the difference and authorizes any reissue or bank action."
         }
       ],
       "related": [
@@ -383,7 +398,8 @@
       "scenarios": [
         "A new supplier must be ready before an invoice arrives. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
         "A supplier has multiple sites and remit addresses. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Tax forms are missing near reporting cutoff. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "Tax forms are missing near reporting cutoff. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
+        "An enrolled supplier asks to switch payment accounts shortly before renewal. Track the renewal notice separately and direct the payment request into the approved supplier verification system. An authorized owner validates the supplier through an established channel and approves changes."
       ],
       "faqs": [
         {
@@ -393,6 +409,10 @@
         {
           "question": "How are bank details handled?",
           "answer": "They should follow an independent verification path and never rely only on the incoming email."
+        },
+        {
+          "question": "Can the team monitor supplier renewals and payment enrollment?",
+          "answer": "The role can maintain the renewal calendar, record spend exceptions against documented terms, send approved enrollment invitations, and track outstanding steps. Procurement approves contract decisions. Authorized finance staff verify and approve payment details."
         }
       ],
       "related": [
@@ -569,7 +589,8 @@
       "scenarios": [
         "A vendor resends an invoice with a revised filename. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
         "Recurring charges share the same amount. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Invoice numbers differ only by punctuation. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "Invoice numbers differ only by punctuation. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
+        "A historical AP export shows the same supplier and invoice number under two entity codes. Compare currency, entity, invoice images, payment references, and any corresponding credit before calling it a recovery candidate. Finance decides whether to request a credit or refund and who contacts the supplier."
       ],
       "faqs": [
         {
@@ -579,6 +600,10 @@
         {
           "question": "Can rules be improved over time?",
           "answer": "Yes. Track false positives, missed patterns, and the reason for each disposition."
+        },
+        {
+          "question": "What does a duplicate payment recovery handoff include?",
+          "answer": "It includes original invoices, supplier and payment references, suspected matches, and prior credits or reversals. Finance validates the candidate and authorizes any supplier contact, credit, refund, or adjustment."
         }
       ],
       "related": [
@@ -773,6 +798,195 @@
       "image": "/studio-20261113/month-end-ap-close-support.webp",
       "alt": "Three women in hijabs engaged in a collaborative office meeting with laptops and notes.",
       "position": "50% 30%"
+    },
+    {
+      "slug": "accounts-payable-backlog-clearing-service",
+      "title": "AP Backlog Clearing",
+      "description": "Sort aged invoices, prepare supported entries, and give your AP lead a weekly view of what cleared and what still needs a decision.",
+      "intro": "A backlog needs its own worklist so the day’s incoming invoices can keep moving. Establish an opening inventory by entity and source, agree where the backlog ends, and document which supplier deadlines and invoice ages change the review order. Give every item one status, even when the same invoice arrived through several channels.",
+      "audience": "AP leads working through accumulated invoices after a staffing change, system cutover, or intake interruption.",
+      "scope": [
+        "Compare the opening inventory with the invoice register. Link duplicates and find the most complete copy before creating a staged record.",
+        "Capture the invoice fields, check purchase orders and receiving evidence, and route missing information to its source owner.",
+        "Keep recent intake in the live queue unless the AP lead explicitly moves it into the backlog."
+      ],
+      "inputs": [
+        "A dated opening inventory by entity and intake source",
+        "Invoice images, PO records, and approval routing rules",
+        "Priority rules and contacts for missing receipts or supplier records"
+      ],
+      "outputs": [
+        "A staged batch of supported invoices with source links",
+        "A blocked-item register with reason, owner, age, and follow-up date",
+        "A weekly bridge from opening inventory through resolved, transferred, and remaining items"
+      ],
+      "workflow": [
+        "Reconcile the opening count with the AP lead and agree which statuses count as cleared.",
+        "Work by priority and stage supported records. Distinguish posting-ready items from requests awaiting a receipt, corrected invoice, or manager decision.",
+        "At each weekly review, reconcile the ending count and assign the oldest or highest-priority open items to named owners."
+      ],
+      "controls": [
+        "Use the same invoice identity and duplicate checks as the live queue.",
+        "Compare completed batches with the opening inventory before reducing the remaining count.",
+        "Separate an invoice staged for review from one posted or paid."
+      ],
+      "boundaries": [
+        "The AP lead decides priority overrides and whether to reopen a period.",
+        "The authorized reviewer approves posting, supplier master changes, and payment."
+      ],
+      "scenarios": [
+        "A branch forwards an older invoice a second time, this time with the receiving slip. Link both emails to the original item and add the missing evidence. The weekly count stays at one invoice.",
+        "An invoice is ready to stage except for a receipt from a closed location. Move it to the blocked register with a named operations owner and keep it visible in the remaining balance."
+      ],
+      "faqs": [
+        {
+          "question": "When does an invoice count as cleared?",
+          "answer": "Agree that definition before work starts. A posted invoice, a confirmed duplicate, and a record moved to another team are different outcomes and should have separate statuses."
+        },
+        {
+          "question": "How do you keep new invoices from getting buried?",
+          "answer": "Agree a cutoff date and an owner for the regular inbox. Keep a separate backlog worklist and log any items intentionally transferred between the two."
+        },
+        {
+          "question": "What does the AP lead get each week?",
+          "answer": "An opening and closing count, a summary of completed outcomes, and a named owner and next action for each unresolved priority item."
+        }
+      ],
+      "related": [
+        "ap-inbox-management",
+        "invoice-data-capture",
+        "three-way-match-support"
+      ],
+      "cta": "Discuss your invoice backlog",
+      "image": "/studio-20261113/accounts-payable-backlog-clearing-service.webp",
+      "alt": "An AP specialist sorting work at a finance desk",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "utility-bill-processing-outsourcing",
+      "title": "Utility Bill Processing Support",
+      "description": "Track utility bills by site, investigate missing or unusual statements, and prepare payment and accrual evidence for finance review.",
+      "intro": "A utility invoice is easier to reconcile when the supplier account, site, and service dates are all recorded. A single statement can cover several meters or include an adjustment from an earlier period. Keep the account roster and the original statement together so reviewers can tell a change in usage from a change in billing period.",
+      "audience": "Multi-location AP or facilities teams managing recurring electric, water, gas, or other utility statements.",
+      "scope": [
+        "Maintain the approved account roster and expected bill calendar.",
+        "Capture service dates, meter or location references, total due, and any separately listed credits or past balances.",
+        "Follow up on missing bills and document exceptions. Prepare supported invoices and a list of missing periods for finance."
+      ],
+      "inputs": [
+        "Approved location and utility account register",
+        "Statements, portal permissions, and escalation contacts",
+        "Cost allocation rules, AP cutoff, and accrual instructions"
+      ],
+      "outputs": [
+        "An account-by-period tracker linked to original statements",
+        "An exception log for estimated readings, missing statements, and overlapping service dates",
+        "A payment-preparation queue and outstanding-period schedule for close review"
+      ],
+      "workflow": [
+        "Compare expected bills against the roster and note accounts with no statement for the period.",
+        "Capture the statement and compare the account number and service dates with adjacent bills. Route conflicting details to facilities or AP.",
+        "At cutoff, send approved invoice evidence and list missing billing periods separately. Record later statements against their original period for the controller’s review."
+      ],
+      "controls": [
+        "Keep the bill issue date, service period, and payment due date in separate fields.",
+        "Track amended bills alongside earlier versions so the same charges do not enter the queue twice.",
+        "Reconcile invoices, open disputes, and missing statements to the account roster at close."
+      ],
+      "boundaries": [
+        "Finance agrees the account allocation, approves accruals, and releases payments.",
+        "The designated account owner handles supplier commitments, tariff disputes, and changes to utility accounts."
+      ],
+      "scenarios": [
+        "A water bill for one property arrives after a landlord changes meter references. Attach the bill, flag the unfamiliar meter, and route it to the facilities owner before finance allocates the charge.",
+        "An electric bill is missing at cutoff. List the account and uncovered service period with its last known statement. If the bill arrives later, link it to the open item so finance can review the accrual or reversal."
+      ],
+      "faqs": [
+        {
+          "question": "Can one bill cover more than one site?",
+          "answer": "Yes. Record the site or meter lines separately where the statement supports them. Route any shared charge to the reviewer under the client’s allocation rules."
+        },
+        {
+          "question": "What happens when a bill is disputed?",
+          "answer": "Keep the statement in the tracker with the issue, original billing reference, and responsible owner. The account owner decides whether to dispute or request a correction, and finance decides the payment disposition."
+        },
+        {
+          "question": "Who decides the accrual?",
+          "answer": "The support role documents expected bills and missing periods. The controller decides the estimate, posting, and reversal."
+        }
+      ],
+      "related": [
+        "invoice-data-capture",
+        "payment-run-preparation",
+        "month-end-ap-close-support"
+      ],
+      "cta": "Plan your utility invoice workflow",
+      "image": "/studio-20261113/utility-bill-processing-outsourcing.webp",
+      "alt": "Finance staff reviewing a worklist at an office desk",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "bank-statement-reconciliation",
+      "title": "Bank and Card Reconciliation Support",
+      "description": "Match approved bank and card statement activity to the ledger and put unreconciled items in a workpaper for finance review.",
+      "intro": "Start with statements and ledger exports for the same entity, account, and cutoff. Bank reconciliations can have deposits in transit and outstanding payments. Card statements can include transactions submitted by cardholders after the statement closes. Give each item an evidence reference and the right follow-up owner.",
+      "audience": "Finance teams that want recurring bank or company card workpapers prepared for an internal reviewer.",
+      "scope": [
+        "Compare statement and ledger balances for the agreed period and match transactions under approved rules.",
+        "Track transfers, bank charges, card credits, missing receipts, and timing differences in separate categories.",
+        "Carry unresolved items forward with their original month, source link, and current owner."
+      ],
+      "inputs": [
+        "Read-only statements and matching ledger extracts",
+        "Prior reconciliation, account identifiers, and cutoff calendar",
+        "Authorized cardholder, Treasury, and controller contacts"
+      ],
+      "outputs": [
+        "A bank or card workpaper by account and period",
+        "Matched activity with statement and ledger references",
+        "An aged list of unmatched items with a reason and proposed next step"
+      ],
+      "workflow": [
+        "Tie beginning balances and open items to the prior reviewed period.",
+        "Match by reference, amount, currency, and date within agreed rules. Escalate items with multiple plausible matches.",
+        "Summarize the remaining difference and give finance the supporting records and reason codes before sign-off."
+      ],
+      "controls": [
+        "Use separate workpapers for bank and card accounts, even when a bank payment settles a card statement.",
+        "Leave ambiguous items open and attach evidence rather than offsetting unrelated differences.",
+        "Report proposed journals separately from completed matches."
+      ],
+      "boundaries": [
+        "The controller approves journals, write-offs, and reconciliation sign-off.",
+        "The authorized finance owner investigates disputed transactions and controls account access."
+      ],
+      "scenarios": [
+        "One bank debit settles an entire card statement. Match the bank debit to the card payment and use the separate card workpaper to check individual charges. This keeps the settlement from being counted as an expense a second time.",
+        "A supplier credit appears on a card statement, but the original charge is in a prior period. Link the credit to that transaction and route any coding adjustment to the controller."
+      ],
+      "faqs": [
+        {
+          "question": "Can bank and card reconciliations share the same data?",
+          "answer": "They can share evidence, but keep a workpaper for each account. A card payment in the bank ledger and the itemized charges in the card ledger represent different parts of the same flow."
+        },
+        {
+          "question": "How are outstanding items carried forward?",
+          "answer": "Keep the original source, first-seen period, amount, and owner. When the item clears, add the new evidence and the clearing date so the reviewer can follow both periods."
+        },
+        {
+          "question": "Who approves a ledger correction?",
+          "answer": "The role prepares a proposed correction with the statement or transaction record. The authorized finance owner decides whether to post it."
+        }
+      ],
+      "related": [
+        "expense-report-review",
+        "payment-run-preparation",
+        "month-end-ap-close-support"
+      ],
+      "cta": "Discuss your reconciliation queue",
+      "image": "/studio-20261113/bank-statement-reconciliation.webp",
+      "alt": "Finance staff reviewing records at a shared work surface",
+      "position": "50% 50%"
     }
   ],
   "photos": {

@@ -1,0 +1,92 @@
+{
+  "accounts-payable-backlog-clearing-service": {
+    "heading": "Separate ready invoices from items that need a decision",
+    "example": "An inherited invoice queue includes old approvals, duplicates, and documents with missing receipts. Reconcile the starting count to source records, group outstanding items by next owner, and give the controller a dated ready-versus-held list.",
+    "question": "How is backlog clearing progress measured?",
+    "answer": "Track reviewed, posted, and held items separately and reconcile status counts back to the same intake population."
+  },
+  "aging-report-preparation": {
+    "heading": "Preserve disputed balances in the aging view",
+    "example": "A supplier balance appears overdue even though part of it is in dispute. Show the total past due, identify the amount on hold and why, and give the AP reviewer the date basis and source report.",
+    "question": "Which due date is used when the invoice and ERP disagree?",
+    "answer": "Capture both values and send the discrepancy to the authorized AP owner before changing reporting inputs."
+  },
+  "ap-inbox-management": {
+    "heading": "Route a supplier follow-up without losing invoice history",
+    "example": "A vendor replies to an old thread with a new invoice attachment and a payment-status question. Link the previous case, register the new invoice separately, and give the status owner the exact request and reply deadline.",
+    "question": "Who should handle a request for new bank details?",
+    "answer": "Use the approved supplier-change process and route it to the designated verifier. Keep the request out of routine payment-status handling."
+  },
+  "bank-statement-reconciliation": {
+    "heading": "Trace settled payments that remain open in the ledger",
+    "example": "A supplier payment cleared the bank as part of a combined withdrawal, but individual ledger items remain open. Match the payment batch to the bank entry and list unmatched lines with references and dates for the reviewer.",
+    "question": "Does matching the bank item allow the reconciliation to be approved?",
+    "answer": "The authorized reviewer approves the reconciliation after reviewing open items and supporting evidence."
+  },
+  "duplicate-invoice-review": {
+    "heading": "Distinguish a duplicate from a valid correction",
+    "example": "Two invoices have similar amounts and numbers, but one may replace the original. Preserve both files and source timestamps, check credit or cancellation references, and present the pair to the owner for disposition before either is released.",
+    "question": "Is a matching amount sufficient evidence of a duplicate?",
+    "answer": "Compare vendor, invoice reference, dates, purpose, and any correction documents before routing a match for review."
+  },
+  "expense-report-review": {
+    "heading": "Handle a card charge and a reimbursement claim for the same purchase",
+    "example": "A report includes a receipt already tied to a company card transaction. Link the two records, flag the potential overlap, and give the approver the claimant and card references in the approved system.",
+    "question": "Who approves a policy exception for an expense?",
+    "answer": "The designated approver decides the exception. Support records the policy reference and the information needed to review it."
+  },
+  "invoice-data-capture": {
+    "heading": "Flag uncertain values before releasing an indexed invoice",
+    "example": "A scan gives a clear tax line but a blurred invoice number. Preserve the source file, mark the field for review, and send only the validated records to the approved export. Reconcile accepted and held entries to the intake count.",
+    "question": "Can values be inferred from an earlier invoice?",
+    "answer": "Use the client’s verified source and exception rules. Place uncertain fields in review with the source attached."
+  },
+  "month-end-ap-close-support": {
+    "heading": "Show which late invoices belong in the cutoff review",
+    "example": "A supplier submits an invoice after close preparations start. Record receipt, invoice and service dates, and purchase or approval references. Present the timing facts for the finance owner to decide the accounting treatment.",
+    "question": "Who decides whether an accrual is needed?",
+    "answer": "The authorized accounting owner decides. AP support can assemble the open receipt, contract, and vendor evidence."
+  },
+  "payment-run-preparation": {
+    "heading": "Keep a changed payee outside the prepared payment batch",
+    "example": "A supplier emails revised banking instructions shortly before a payment run. Set the affected invoice aside under the approved change procedure and give the payment reviewer the held-item reference and verification status.",
+    "question": "Can a prepared payment file be released by the support team?",
+    "answer": "The client’s authorized signers control release. Support can prepare the review file and document unresolved exceptions."
+  },
+  "purchase-order-reconciliation": {
+    "heading": "Resolve an open order before treating it as fully received",
+    "example": "A purchase order shows a partial receipt while the bill shows the full order quantity. Compare items and dates across records and flag any unmatched quantities with the buyer or receiving owner.",
+    "question": "What happens when the order change has no approved record?",
+    "answer": "Keep the mismatch open and request the approved change or other source evidence from its owner."
+  },
+  "tax-document-collection": {
+    "heading": "Record the request history without exposing tax records",
+    "example": "A vendor replies that its paperwork was sent to a different mailbox. Verify receipt through the approved secure channel and update the tracker with the document status and review owner. Keep sensitive fields outside general reminders.",
+    "question": "Who makes the tax classification decision?",
+    "answer": "The client’s authorized tax owner reviews and classifies the vendor. Support can track collection and completeness."
+  },
+  "three-way-match-support": {
+    "heading": "Document why a split delivery cannot clear in one pass",
+    "example": "An invoice covers two deliveries, but the second receipt missed the cutoff. Match supported quantities under the approved tolerance rules and route the remaining portion with the purchase order, receipt evidence, and buyer contact.",
+    "question": "Can a short receipt be overridden?",
+    "answer": "An authorized owner reviews exceptions under the company’s documented rules. Support records the evidence and proposed resolution."
+  },
+  "utility-bill-processing-outsourcing": {
+    "heading": "Identify a utility change before it reaches the pay queue",
+    "example": "A site’s bill jumps after the provider changes its billing cycle. Compare the period, meter or account identifiers, and prior balance. Give the reviewer an exception note before changing allocations or routing the item for payment.",
+    "question": "How should a bill covering two locations be recorded?",
+    "answer": "Use the approved location and allocation references and route unassigned amounts to the finance owner."
+  },
+  "vendor-onboarding-administration": {
+    "heading": "Separate supplier approval from payment readiness",
+    "example": "A buyer approves a new supplier while required payee verification is still open. Record procurement approval separately from finance readiness and keep the setup pending until the designated verifier confirms the outstanding step.",
+    "question": "Who can activate the supplier record?",
+    "answer": "The client’s authorized owner approves activation after the required reviews. Support maintains the evidence and queue status."
+  },
+  "vendor-statement-reconciliation": {
+    "heading": "Trace a credit present on the statement but missing in the ledger",
+    "example": "A supplier statement includes a credit the internal ledger does not show. Link the statement entry to the original invoice, request the missing credit memo through the approved channel, and keep the variance open with its next review date.",
+    "question": "What does the reviewer receive at period end?",
+    "answer": "Provide statement and ledger dates, matched entries, unresolved differences, and a named next owner for each item."
+  }
+}

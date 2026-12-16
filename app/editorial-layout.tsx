@@ -26,6 +26,7 @@ export function EditorialLayout({ items, related = [], children }: { items: TocI
     <aside className="editorial-sidebar" aria-label="Article navigation">
       <nav aria-label="Table of contents"><h2>Table of contents</h2>{links}</nav>
       <section aria-labelledby="editorial-related-title"><h2 id="editorial-related-title">Continue exploring</h2><ul><li><a href="/services">Accounts payable support services</a></li><li><a href="/contact-us">Plan a consultation</a></li>{related.slice(0, 4).map((item) => <li key={item.href}><a href={normalizeInternalHref(item.href)}>{item.label}</a></li>)}</ul></section>
+      <a className="editorial-sidebar-cta" href="/contact-us">Plan a consultation</a>
     </aside>
     <div className="editorial-content">{children}</div>
   </div>;

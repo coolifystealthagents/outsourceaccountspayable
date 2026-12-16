@@ -1,4 +1,5 @@
 import type {Metadata} from 'next';
+import type {ReactNode} from 'react';
 import {notFound} from 'next/navigation';
 import {Header, Footer, CTA, JsonLd} from '../../components';
 import {blogDetails, blogPosts, getBlogDetailBySlug, getBlogPostBySlug, site} from '../../data';
@@ -37,6 +38,20 @@ function detailImage(slug: string) {
   const detail = (blogDetails as Record<string, any>)[slug];
   const image = publicImageOrFallback(detail?.thumbnail, slug);
   return [{url: `https://${String(site.domain).toLowerCase()}${image}`, width: 1200, height: 630, alt: blogPosts.find((item) => item.slug === slug)?.title}];
+}
+
+function inlineText(text: string, key: string) {
+  const nodes: ReactNode[] = [];
+  const pattern = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g;
+  let start = 0;
+  for (const match of text.matchAll(pattern)) {
+    const index = match.index ?? 0;
+    if (index > start) nodes.push(text.slice(start, index));
+    nodes.push(<a key={`${key}-${index}`} href={match[2]}>{match[1]}</a>);
+    start = index + match[0].length;
+  }
+  if (start < text.length) nodes.push(text.slice(start));
+  return nodes;
 }
 
 export default async function Post({params}: {params: Promise<{slug: string}>}) {
@@ -91,11 +106,17 @@ export default async function Post({params}: {params: Promise<{slug: string}>}) 
       {faqSchema && <JsonLd data={faqSchema}/>}
       <article className="container guide-article">
         <nav className="article-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog">Blog</a></nav>
-        <p className="eyebrow">Philippines AP staffing guide</p>
-        <h1>{post.title}</h1>
-        <p className="lead">{post.excerpt}</p>
-        {detail.published && <p className="article-meta">Published <time dateTime={detail.published}>{formatPublicationDate(detail.published)}</time> · {post.minutes} minute read · Philippines-only staffing</p>}
-        <img src={articleImage} alt={`${post.title} illustration`} width="1200" height="630" style={{width:'100%',height:'auto'}}/>
+        <div className="owner-split-hero article-hero">
+          <div className="article-hero-copy">
+            <p className="eyebrow">Philippines AP staffing guide</p>
+            <h1>{post.title}</h1>
+            <p className="lead">{post.excerpt}</p>
+            {detail.published && <p className="article-meta">Published <time dateTime={detail.published}>{formatPublicationDate(detail.published)}</time> · {post.minutes} minute read · Philippines-only staffing</p>}
+          </div>
+          <figure className="article-hero-media">
+            <img src={articleImage} alt={`${post.title} illustration`} width="1200" height="630"/>
+          </figure>
+        </div>
 
         <EditorialLayout items={[
           {id:'direct-answer',label:'Direct answer'},
@@ -104,12 +125,12 @@ export default async function Post({params}: {params: Promise<{slug: string}>}) 
           ...detail.sections.map((section:any,index:number)=>({id:`section-${index+1}`,label:section.title})),
           ...(detail.workflow?[{id:'invoice-path',label:'Sample workflow'}]:[]),
           ...(detail.faqs?[{id:'faq-title',label:'Common questions'}]:[]),
-          ...(detail.sources?[{id:'sources-title',label:'Sources'}]:[]),
+          ...(detail.sources && detail.includeSourcesInToc ? [{id:'sources-title',label:detail.sourcesHeading||'Source notes'}]:[]),
         ]} related={(detail.relatedLinks||[]).filter((link:any)=>link?.href).slice(0,4)}><div className="article-body">
 
         <section className="answer-card" aria-labelledby="direct-answer">
           <p className="section-kicker">Direct answer</p>
-          <h2 id="direct-answer">What this role should do</h2>
+          <h2 id="direct-answer">{detail.shortAnswerTitle || 'What this role should do'}</h2>
           <p>{detail.shortAnswer}</p>
         </section>
 
@@ -173,12 +194,16 @@ export default async function Post({params}: {params: Promise<{slug: string}>}) 
 
         {detail.expertQuote && <blockquote className="article-block expert-quote"><p>"{detail.expertQuote.text}"</p><cite>{detail.expertQuote.cite}</cite></blockquote>}
 
+        {detail.banners?.[0] && <aside className="article-banner owner-sheet-banner" data-article-banner="true"><div><span>{detail.banners[0].eyebrow}</span><strong>{detail.banners[0].title}</strong><p>{detail.banners[0].text}</p></div><a className="article-banner-cta" data-banner-cta="true" href={detail.banners[0].href}>{detail.banners[0].label}</a></aside>}
+
         {detail.sections.map((section: any, index: number) => <div key={section.title}>
           <section className="article-block prose-block" id={`section-${index+1}`}>
             <h2>{section.title}</h2>
-            {section.paragraphs.map((paragraph: string) => <p data-narrative="true" key={paragraph}>{paragraph}</p>)}
+            {section.paragraphs?.map((paragraph: string) => <p data-narrative="true" key={paragraph}>{inlineText(paragraph, `p-${index}`)}</p>)}
+            {section.steps && <ol className="article-steps">{section.steps.map((step: string) => <li key={step}>{step}</li>)}</ol>}
+            {section.closingParagraphs?.map((paragraph: string) => <p data-narrative="true" key={paragraph}>{inlineText(paragraph, `c-${index}`)}</p>)}
           </section>
-          {detail.banners && (index + 1) % 2 === 0 && detail.banners[(index + 1) / 2 - 1] && <aside className="article-banner" data-article-banner="true"><div><span>{detail.banners[(index + 1) / 2 - 1].eyebrow}</span><strong>{detail.banners[(index + 1) / 2 - 1].title}</strong><p>{detail.banners[(index + 1) / 2 - 1].text}</p></div><a href={detail.banners[(index + 1) / 2 - 1].href}>{detail.banners[(index + 1) / 2 - 1].label}</a></aside>}
+          {detail.banners?.[1] && index === 2 && <aside className="article-banner owner-sheet-banner" data-article-banner="true"><div><span>{detail.banners[1].eyebrow}</span><strong>{detail.banners[1].title}</strong><p>{detail.banners[1].text}</p></div><a className="article-banner-cta" data-banner-cta="true" href={detail.banners[1].href}>{detail.banners[1].label}</a></aside>}
         </div>)}
 
         {detail.bodyLinks?.length > 0 && <p className="article-context-links">Continue exploring: {detail.bodyLinks.filter((link:any)=>link?.href).map((link:any,index:number)=><span key={link.href}>{index > 0 ? " · " : ""}<a href={link.href}>{link.label}</a></span>)}</p>}
@@ -208,18 +233,22 @@ export default async function Post({params}: {params: Promise<{slug: string}>}) 
 
         {detail.faqs && <section className="article-block faq-block" aria-labelledby="faq-title">
           <p className="section-kicker">Common questions</p>
-          <h2 id="faq-title">Accounts payable virtual assistant FAQs</h2>
-          {detail.faqs.map((faq: any) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}
+          <h2 id="faq-title">{detail.faqHeading || 'Frequently asked questions'}</h2>
+          {detail.faqs.map((faq: any) => <details key={faq.question}><summary>{faq.question}</summary><p>{inlineText(faq.answer, faq.question)}</p></details>)}
         </section>}
+
+        {detail.banners?.[2] && <aside className="article-banner owner-sheet-banner" data-article-banner="true"><div><span>{detail.banners[2].eyebrow}</span><strong>{detail.banners[2].title}</strong><p>{detail.banners[2].text}</p></div><a className="article-banner-cta" data-banner-cta="true" href={detail.banners[2].href}>{detail.banners[2].label}</a></aside>}
 
         {detail.sources && <section className="article-block sources-block" aria-labelledby="sources-title">
           <p className="section-kicker">Factual checks</p>
-          <h2 id="sources-title">Sources</h2>
-          <p>These sources support the tax-form, access-control, and phishing guidance in this article. The planning numbers above are labeled examples and do not come from these sources.</p>
+          <h2 id="sources-title">{detail.sourcesHeading || 'Source notes'}</h2>
+          <p>{detail.sourcesNote || 'These sources support the tax-form, access-control, and phishing guidance in this article. The planning numbers above are labeled examples and do not come from these sources.'}</p>
           <ol>{detail.sources.map((source: any) => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.name}</a><span>{source.note}</span></li>)}</ol>
         </section>}
-      <p className='article-source-note'><a href="https://www.ilo.org/global/topics/non-standard-employment/WCMS_534825/lang--en/index.htm" target="_blank" rel="noopener noreferrer">International Labour Organization guidance on remote work arrangements</a> reinforces why remote role briefs should document expectations, communication rhythms, and accountable handoffs.</p>
+        {detail.legacyFooterNotes !== false && <>
+        <p className='article-source-note'><a href="https://www.ilo.org/global/topics/non-standard-employment/WCMS_534825/lang--en/index.htm" target="_blank" rel="noopener noreferrer">International Labour Organization guidance on remote work arrangements</a> reinforces why remote role briefs should document expectations, communication rhythms, and accountable handoffs.</p>
         <p className='article-source-note'><a href='/contact-us'>Contact Us</a> to turn this article into a scoped Philippines-based staffing brief.</p>
+        </>}
         </div></EditorialLayout>
         </article>
       <CTA/>

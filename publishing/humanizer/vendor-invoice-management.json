@@ -1,0 +1,39 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/vendor-invoice-management.before.md",
+  "before_sha256": "504b9bbca698b73920799b7bcff836d6ec093feb6a36e54a09d8d63a18580c52",
+  "audit_path": "publishing/humanizer/vendor-invoice-management.audit.md",
+  "final_sha256": "2e9971c77023c3169670cc2ded20cd79e752b1e90069305a00e42bfb5bc939f0",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Overview of vendor invoice management systems",
+    "What a system includes",
+    "Terms to know",
+    "What happens without a clear process",
+    "Setting up an effective invoice management process",
+    "Start with a simple map",
+    "Choose matching rules",
+    "Set approval limits",
+    "Write rules for exceptions",
+    "Test on real bills",
+    "Tools to boost invoice handling capabilities",
+    "What OpenText VIM does",
+    "How to compare tools",
+    "Steps to implement OpenText VIM for invoice management",
+    "Benefits of streamlined vendor invoice management",
+    "Common challenges and solutions",
+    "Frequently asked questions",
+    "What is vendor invoice management?",
+    "How does OpenText VIM help invoice processing?",
+    "What steps help implement an invoice management system?",
+    "Next steps"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

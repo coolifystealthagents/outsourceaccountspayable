@@ -1,4 +1,5 @@
 import type { ResearchPost } from './research-batch';
+import { dec16BlogPosts, dec16BlogDetails } from './blog-dec16-batch';
 
 export const site = {
   domain: 'OutsourceAccountsPayable.com',
@@ -38,7 +39,8 @@ export const blogPosts = [
     "title": "Accounts payable virtual assistant: tasks, controls, and hiring plan",
     "excerpt": "See which AP tasks a Filipino virtual assistant can prepare and which decisions stay with your finance owner. Use the tables, scripts, and first-week plan to shape a safer role.",
     "minutes": 12
-  }
+  },
+  ...dec16BlogPosts
 ];
 
 export const getBlogPostBySlug = (slug: string) => blogPosts.find(post => post.slug === slug);
@@ -155,6 +157,7 @@ export const blogDetails = {
       { name: 'CISA, Recognize and Report Phishing', url: 'https://www.cisa.gov/secure-our-world/recognize-and-report-phishing', note: 'CISA describes urgent or emotional language as a phishing warning sign and recommends verifying suspicious messages through trusted channels.' },
     ],
   },
+  ...dec16BlogDetails,
 } as const;
 
 export const getBlogDetailBySlug = (slug: string) => (blogDetails as Record<string, any>)[slug];

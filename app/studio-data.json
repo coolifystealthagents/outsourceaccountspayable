@@ -987,6 +987,69 @@
       "image": "/studio-20261113/bank-statement-reconciliation.webp",
       "alt": "Finance staff reviewing records at a shared work surface",
       "position": "50% 50%"
+    },
+    {
+      "slug": "invoice-coding-and-gl-allocation-service",
+      "title": "Invoice Coding and GL Allocation",
+      "description": "Apply approved general ledger and cost-center rules to captured invoices and hand finance a review-ready coded batch.",
+      "serviceDescription": "Outsource line-level invoice coding and cost-center allocation under your finance team’s rules. Receive coded batches, control totals, and a separate exception log for review.",
+      "intro": "When an invoice covers several departments, getting its supplier and total into the AP system is only the first step. Each charge still needs an account, an entity, and the right department or project. This service starts with captured invoices and a coding guide that your finance team has approved. The specialist records each allocation and its source, then separates any unapproved or ambiguous items from the batch headed for review.",
+      "audience": "Controllers and AP leads with a recurring batch of captured invoices that need coding across accounts, cost centers, business entities, or project codes.",
+      "scope": [
+        "Turn captured invoice lines into draft general ledger (GL) distributions using the approved chart of accounts, required accounting dimensions, and current mapping rules.",
+        "Split shared charges using approved invoice references or allocation schedules. Check which portions can be coded from evidence and which need a decision from the cost-center owner.",
+        "Route missing codes, inactive dimensions, unclear credits, and differences in line totals to a named reviewer. Keep the original invoice and prior decisions attached."
+      ],
+      "inputs": [
+        "Captured invoices with source files, entity IDs, supplier references, and supporting purchase orders or approved schedules where applicable.",
+        "A current chart of accounts, required cost centers and project codes, with sample invoices that show how to treat recurring charges, freight, tax, or credits.",
+        "Staging or export instructions, the review cutoff, and an owner who can resolve conflicting rules or approve a new allocation."
+      ],
+      "outputs": [
+        "A draft batch with each invoice, source line, GL account, entity, cost center, and allocated amount. Include a source reference for each split.",
+        "A control summary by entity and currency showing the captured gross total, proposed coded amount, and any amount held for review.",
+        "An exception register that shows the issue, evidence, named reviewer, and next step. Keep decisions and corrected versions traceable to the original record."
+      ],
+      "workflow": [
+        "Agree on the coding rules and run a sample batch. Include a repeat supplier, a shared charge, and a credit so the reviewer can confirm how each should be represented.",
+        "Apply the agreed rules to the live queue. Reconcile distributions to the captured invoice and check the required coding fields against current account and dimension lists.",
+        "Send the coded batch and exception register together. If a reviewer corrects a line, record the reason, apply the decision to the right version, and rerun the control totals before handing it back."
+      ],
+      "controls": [
+        "Check totals in the invoice currency before putting an item into the review batch. Keep tax, freight, rounding, and credits visible when the client’s rules give them separate treatment.",
+        "Record which rule or source supported each split. Prior invoice coding can give a reviewer context, especially when the entity or purpose of a new charge differs.",
+        "Separate prepared, held, and approved records. A batch that ties to the invoice totals still needs the finance reviewer’s approval before it can move to posting."
+      ],
+      "boundaries": [
+        "Finance owns the chart of accounts, accounting and tax treatment, new allocation rules, and decisions about conflicting or unsupported codes.",
+        "The specialist prepares entries for review. The authorized finance owner approves changes and controls posting, payment approval, and release."
+      ],
+      "scenarios": [
+        "A supplier sends one bill for repairs at two sites and includes a single delivery charge. The service lines carry site references, so the specialist assigns those costs to the corresponding centers under the approved rules. With no rule for delivery, the specialist leaves that charge in review and gives the owner the invoice line and proposed batch total.",
+        "A supplier issues a credit for part of a previously coded invoice. The specialist links the credit to the original transaction, identifies the affected lines, and uses the approved credit rule to prepare the draft. If a line references a retired project, the reviewer resolves the replacement code before the item is released."
+      ],
+      "faqs": [
+        {
+          "question": "Can you start with invoices already captured by our team?",
+          "answer": "Yes. Provide the staged records and the linked invoice files. We agree on the coding fields and check how your team wants the work returned, such as an import-ready file for review or a staged batch in the AP system."
+        },
+        {
+          "question": "How do you handle a split when the invoice has no department or site reference?",
+          "answer": "Use an approved allocation schedule if one exists for that invoice. Otherwise, keep the item in the exception register with the amount, supplier reference, and the specific allocation question for the appropriate owner."
+        },
+        {
+          "question": "What happens if a coding rule changes during a batch?",
+          "answer": "The reviewer confirms its effective date and the invoices it applies to. The specialist records the rule version, rechecks affected drafts, and provides refreshed control totals before the next handoff."
+        }
+      ],
+      "related": [
+        "invoice-data-capture",
+        "month-end-ap-close-support"
+      ],
+      "image": "/studio-20261113/invoice-coding-and-gl-allocation-service.webp",
+      "alt": "Two accounts payable colleagues checking an invoice against an on-screen record",
+      "position": "center",
+      "cta": "Discuss your invoice coding workflow"
     }
   ],
   "photos": {

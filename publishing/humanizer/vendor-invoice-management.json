@@ -2,9 +2,9 @@
   "policy": "plain-language-humanizer-2026-12-08",
   "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
   "before_path": "publishing/humanizer/vendor-invoice-management.before.md",
-  "before_sha256": "504b9bbca698b73920799b7bcff836d6ec093feb6a36e54a09d8d63a18580c52",
+  "before_sha256": "2e9971c77023c3169670cc2ded20cd79e752b1e90069305a00e42bfb5bc939f0",
   "audit_path": "publishing/humanizer/vendor-invoice-management.audit.md",
-  "final_sha256": "2e9971c77023c3169670cc2ded20cd79e752b1e90069305a00e42bfb5bc939f0",
+  "final_sha256": "fbb0e07a1fb684fc05c3060bcdde80d563d6f758fbc03ec3cc17257211c8ccf9",
   "passes": [
     "humanize",
     "audit",

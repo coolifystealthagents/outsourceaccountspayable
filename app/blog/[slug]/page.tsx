@@ -197,8 +197,8 @@ export default async function Post({params}: {params: Promise<{slug: string}>}) 
         {detail.banners?.[0] && <aside className="article-banner owner-sheet-banner" data-article-banner="true"><div><span>{detail.banners[0].eyebrow}</span><strong>{detail.banners[0].title}</strong><p>{detail.banners[0].text}</p></div><a className="article-banner-cta" data-banner-cta="true" href={detail.banners[0].href}>{detail.banners[0].label}</a></aside>}
 
         {detail.sections.map((section: any, index: number) => <div key={section.title}>
-          <section className="article-block prose-block" id={`section-${index+1}`}>
-            <h2>{section.title}</h2>
+          <section className="article-block prose-block">
+            <h2 id={`section-${index+1}`}>{section.title}</h2>
             {section.paragraphs?.map((paragraph: string) => <p data-narrative="true" key={paragraph}>{inlineText(paragraph, `p-${index}`)}</p>)}
             {section.steps && <ol className="article-steps">{section.steps.map((step: string) => <li key={step}>{step}</li>)}</ol>}
             {section.closingParagraphs?.map((paragraph: string) => <p data-narrative="true" key={paragraph}>{inlineText(paragraph, `c-${index}`)}</p>)}

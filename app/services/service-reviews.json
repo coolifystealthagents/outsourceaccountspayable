@@ -88,5 +88,11 @@
     "example": "A supplier statement includes a credit the internal ledger does not show. Link the statement entry to the original invoice, request the missing credit memo through the approved channel, and keep the variance open with its next review date.",
     "question": "What does the reviewer receive at period end?",
     "answer": "Provide statement and ledger dates, matched entries, unresolved differences, and a named next owner for each item."
+  },
+  "invoice-coding-and-gl-allocation-service": {
+    "heading": "Check that the split is supported.",
+    "example": "An invoice can add up perfectly while still assigning a charge to the wrong cost center. Before your first batch is released, review a mix of standard invoices, shared expenses, and credits. For each sampled line, open the source document and trace the account, owner, and amount back to a rule or an approved decision. Send incomplete exceptions back with the exact question the next reviewer needs to answer.",
+    "question": "Can you check coding that was assigned automatically?",
+    "answer": "The specialist can compare suggested codes with the invoice and the approved mapping, then flag mismatches or stale dimensions. Your finance owner decides how to correct the record or revise the rule behind the suggestion."
   }
 }

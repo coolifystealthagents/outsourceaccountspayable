@@ -4,7 +4,7 @@
   "before_path": "publishing/humanizer/vendor-invoice-management.before.md",
   "before_sha256": "2e9971c77023c3169670cc2ded20cd79e752b1e90069305a00e42bfb5bc939f0",
   "audit_path": "publishing/humanizer/vendor-invoice-management.audit.md",
-  "final_sha256": "fbb0e07a1fb684fc05c3060bcdde80d563d6f758fbc03ec3cc17257211c8ccf9",
+  "final_sha256": "e90789e51c5b810f266057614a515ce28531fb77e250802b4a32ac5035dc793e",
   "passes": [
     "humanize",
     "audit",

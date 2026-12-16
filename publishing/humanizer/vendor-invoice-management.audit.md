@@ -3,7 +3,7 @@
 Policy: plain-language-humanizer-2026-12-08
 Skill commit: a32f24407364c74c812b43c15926d638bee1e072
 Input (pre-edit): publishing/humanizer/vendor-invoice-management.before.md (sha256 2e9971c77023c3169670cc2ded20cd79e752b1e90069305a00e42bfb5bc939f0, the article text carried by the reviewed revision at 94cb30b; the earlier first-draft copy remains in git history at 94cb30b).
-Final: publishing/2026-12-16/vendor-invoice-management.md (sha256 fbb0e07a1fb684fc05c3060bcdde80d563d6f758fbc03ec3cc17257211c8ccf9, mirrored in app/blog-dec16-batch.ts).
+Final: publishing/2026-12-16/vendor-invoice-management.md (sha256 e90789e51c5b810f266057614a515ce28531fb77e250802b4a32ac5035dc793e, mirrored in app/blog-dec16-batch.ts).
 
 ## Humanize pass
 Read all 21 headings and every prose section in the pre-edit article before changing text. The article was already in short 2-3 sentence paragraphs, so the rewrite kept that shape, frontmatter, metadata, the single required internal link, and every product and workflow claim. Changes made for plain, human wording:
@@ -30,3 +30,7 @@ Verified the final Markdown headings in order, preserved the exact title/descrip
 - Setup steps, approval limits, exception rules, duplicate checks, and benefits remain planning guidance, not measured statistics.
 - Frontmatter metadata, step list, FAQ answers, source list, and the required internal link are untouched.
 The same revised prose was copied into the structured article data in app/blog-dec16-batch.ts so the rendered article matches the reviewed Markdown source. No facts were dropped or changed.
+
+
+## Publisher correction pass
+The duplicate-content gate flagged ten paragraphs shared with another site's article. Rewrote those ten paragraphs in publishing/2026-12-16/vendor-invoice-management.md and mirrored the same text in app/blog-dec16-batch.ts. The rewrites keep the same facts and section order: seller bills, purchase order price check, invoices sitting in inboxes/desks/shared folders, late payments and duplicate or mispriced bills, one route and one owner per bill, tracing an invoice from arrival to payment, listing current tools, naming one owner with backups, starting with a small change, and keeping each handoff visible. Frontmatter, title, headings, internal link, steps, FAQs, sources, and metadata are unchanged. Rechecked plain-language metrics on the final article: 1,488 words, 175 sentences, average 8.50 words, estimated grade 3.78, 0 long sentences. No facts were dropped or added. Final sha256: e90789e51c5b810f266057614a515ce28531fb77e250802b4a32ac5035dc793e.

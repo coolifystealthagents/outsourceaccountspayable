@@ -8,9 +8,9 @@ category: "blog"
 
 ## Overview of vendor invoice management systems
 
-Vendor invoice management means handling bills from sellers. A vendor is a seller. An invoice is the bill they send.
+Vendor invoice management means handling bills from sellers. A seller sends a bill that lists what you owe.
 
-The job starts when a bill arrives. It ends when the bill is checked and paid. Good vendor invoice management keeps each step clear.
+The process starts when a bill arrives at your team. It ends after the bill is checked and paid. A clear flow keeps each handoff easy to see.
 
 A vendor invoice management system is a set of tools and rules. They sit behind that work. The system links the mailroom or inbox, the finance team, and the accounting system.
 
@@ -24,7 +24,7 @@ Some systems do all four parts in one place. Others link a few tools.
 
 ### Terms to know
 
-A purchase order is your promise to buy something. It locks in a set price. You match the bill to that order to check it.
+A purchase order shows what you agreed to buy. It also sets the price. Check the bill against that order before you approve it.
 
 Three-way matching checks the bill, the order, and the receipt. If all three agree, the bill is ready to approve. If they do not, the bill becomes an exception.
 
@@ -32,23 +32,23 @@ An exception is any bill that does not match or lacks proof. Someone must review
 
 ### What happens without a clear process
 
-Bills can pile up in email inboxes. Some sit on a desk. Others wait in a shared folder with no owner.
+Bills often land in many spots. One may sit in an inbox, on a desk, or in a shared folder. No one is sure who should move it.
 
-When that happens, payments slip past due dates. Your team may pay the same bill twice. Or it may miss a wrong price.
+When bills get lost, a payment can be late. Staff may also pay one bill twice. A wrong price may slip by.
 
-A simple process fixes most of this. Each bill gets one path and one owner. It also gets one clear status.
+A clear process fixes most of these issues. Each bill follows one route and has one owner. Its status is easy to see.
 
 ## Setting up an effective invoice management process
 
-You do not need a huge project to start. A good setup follows a bill's real path. Keep each step simple and easy to check.
+Start with a small change. Build the process around how bills move through your team. Make each step easy to follow and check.
 
 ### Start with a simple map
 
-Write down how a bill moves today. Note who opens it, who checks it, and who pays it. Mark the spots where bills wait or get lost.
+Start with one bill and follow it from arrival to payment. List each step and the person who does it. Note where a bill waits or goes missing.
 
-List the tools your team uses now. That may be email, a shared drive, or a spreadsheet. Your new setup should fit them or replace them in steps.
+Write down the software you use today. Email, shared drives, and spreadsheets are common. Pick a setup that works with them, or swaps them out over time.
 
-Pick one owner for the full process. Give each task a clear backup too. That way no bill gets stuck when someone is out.
+Choose one person to own the full process. Give each task a clear backup. Then work can go on when someone is away.
 
 ### Choose matching rules
 

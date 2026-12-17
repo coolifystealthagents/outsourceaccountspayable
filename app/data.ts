@@ -1,5 +1,6 @@
 import type { ResearchPost } from './research-batch';
 import { dec16BlogPosts, dec16BlogDetails } from './blog-dec16-batch';
+import { dec17BlogPosts, dec17BlogDetails } from './blog-dec17-batch';
 
 export const site = {
   domain: 'OutsourceAccountsPayable.com',
@@ -40,7 +41,8 @@ export const blogPosts = [
     "excerpt": "See which AP tasks a Filipino virtual assistant can prepare and which decisions stay with your finance owner. Use the tables, scripts, and first-week plan to shape a safer role.",
     "minutes": 12
   },
-  ...dec16BlogPosts
+  ...dec16BlogPosts,
+  ...dec17BlogPosts
 ];
 
 export const getBlogPostBySlug = (slug: string) => blogPosts.find(post => post.slug === slug);
@@ -158,6 +160,7 @@ export const blogDetails = {
     ],
   },
   ...dec16BlogDetails,
+  ...dec17BlogDetails,
 } as const;
 
 export const getBlogDetailBySlug = (slug: string) => (blogDetails as Record<string, any>)[slug];

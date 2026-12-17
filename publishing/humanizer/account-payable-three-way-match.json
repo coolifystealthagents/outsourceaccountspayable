@@ -1,0 +1,28 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/account-payable-three-way-match.before.md",
+  "before_sha256": "0aedc39ba5b29505107c1ac9f4c29a17f83dd9699e6f5b9550c9ea92c7ae409c",
+  "audit_path": "publishing/humanizer/account-payable-three-way-match.audit.md",
+  "final_sha256": "a6f995bf037f4e45cc83f5086f50fcb100325ffeb2a1c70311513886536932b8",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Definition and importance of three-way matching",
+    "Components: invoice, purchase order, and receipt",
+    "How three-way matching prevents errors and fraud",
+    "Implementation best practices",
+    "Common challenges and troubleshooting",
+    "Frequently asked questions",
+    "Why is three-way matching critical in AP?",
+    "What is the difference between two-way and three-way matching?",
+    "What should a team do when a bill does not match?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

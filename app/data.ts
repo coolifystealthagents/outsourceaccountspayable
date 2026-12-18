@@ -1,6 +1,7 @@
 import type { ResearchPost } from './research-batch';
 import { dec16BlogPosts, dec16BlogDetails } from './blog-dec16-batch';
 import { dec17BlogPosts, dec17BlogDetails } from './blog-dec17-batch';
+import { dec18BlogPosts, dec18BlogDetails } from './blog-dec18-batch';
 
 export const site = {
   domain: 'OutsourceAccountsPayable.com',
@@ -42,7 +43,8 @@ export const blogPosts = [
     "minutes": 12
   },
   ...dec16BlogPosts,
-  ...dec17BlogPosts
+  ...dec17BlogPosts,
+  ...dec18BlogPosts
 ];
 
 export const getBlogPostBySlug = (slug: string) => blogPosts.find(post => post.slug === slug);
@@ -161,6 +163,7 @@ export const blogDetails = {
   },
   ...dec16BlogDetails,
   ...dec17BlogDetails,
+  ...dec18BlogDetails,
 } as const;
 
 export const getBlogDetailBySlug = (slug: string) => (blogDetails as Record<string, any>)[slug];

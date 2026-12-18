@@ -1,0 +1,30 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/outsourcing-accounts-payable-services.before.md",
+  "before_sha256": "5e0ef44868ceab6756aad565fdade8ee074dd4544024345a6cc9d86411945c97",
+  "audit_path": "publishing/humanizer/outsourcing-accounts-payable-services.audit.md",
+  "final_sha256": "13aaed494e99f81fc261570c2baf0439edf625134974be3f46f5949a976797f3",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "What are accounts payable outsourcing services?",
+    "Advantages of managed AP services",
+    "Assessing if outsourcing fits your business",
+    "Key considerations before outsourcing",
+    "Steps to engage an outsourcing provider",
+    "Frequently asked questions",
+    "Is accounts payable outsourcing right for your business?",
+    "What is the difference between AP outsourcing and AP software?",
+    "Which accounts payable tasks should stay in-house?",
+    "How should we measure a managed AP provider?",
+    "What should a provider contract include?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

@@ -201,6 +201,13 @@ export default async function Post({params}: {params: Promise<{slug: string}>}) 
             <h2 id={`section-${index+1}`}>{section.title}</h2>
             {section.paragraphs?.map((paragraph: string) => <p data-narrative="true" key={paragraph}>{inlineText(paragraph, `p-${index}`)}</p>)}
             {section.steps && <ol className="article-steps">{section.steps.map((step: string) => <li key={step}>{step}</li>)}</ol>}
+            {section.table && <div className="sheet-table-wrap" tabIndex={0} role="region" aria-label={section.table.label || `${section.title} table`}>
+              <table className="sheet-data-table">
+                {section.table.label && <caption>{section.table.label}</caption>}
+                <thead><tr>{section.table.columns.map((column: string) => <th key={column} scope="col">{column}</th>)}</tr></thead>
+                <tbody>{section.table.rows.map((row: string[], rowIndex: number) => <tr key={`${section.title}-row-${rowIndex}`}>{row.map((cell: string, cellIndex: number) => cellIndex === 0 ? <th key={cellIndex} scope="row">{cell}</th> : <td key={cellIndex}>{cell}</td>)}</tr>)}</tbody>
+              </table>
+            </div>}
             {section.closingParagraphs?.map((paragraph: string) => <p data-narrative="true" key={paragraph}>{inlineText(paragraph, `c-${index}`)}</p>)}
           </section>
           {detail.banners?.[1] && index === 2 && <aside className="article-banner owner-sheet-banner" data-article-banner="true"><div><span>{detail.banners[1].eyebrow}</span><strong>{detail.banners[1].title}</strong><p>{detail.banners[1].text}</p></div><a className="article-banner-cta" data-banner-cta="true" href={detail.banners[1].href}>{detail.banners[1].label}</a></aside>}

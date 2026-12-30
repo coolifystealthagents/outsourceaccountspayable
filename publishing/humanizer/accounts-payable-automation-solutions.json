@@ -1,0 +1,29 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/accounts-payable-automation-solutions.before.md",
+  "before_sha256": "7e282ceeeb8c1d90f31712bfddb7800b00f79ea33e94fa7bcee40ace7aa2e19d",
+  "audit_path": "publishing/humanizer/accounts-payable-automation-solutions.audit.md",
+  "final_sha256": "c7c50e9a1794a533ac99f938ebc21ff05a603f33af42a19976c26c05446cc789",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Overview of Accounts Payable Automation",
+    "Top 8 AP Automation Software Solutions",
+    "How AP Automation Works",
+    "Return on Investment and Cost Considerations",
+    "Choosing the Right Solution for Your Business",
+    "Frequently asked questions",
+    "How do AP automation solutions help a small team?",
+    "Are AP automation solutions worth the cost?",
+    "What is the difference between two-way and three-way matching?",
+    "Do AP automation tools replace staff?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
